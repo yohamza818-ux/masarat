@@ -1,0 +1,471 @@
+/* ===== صفحة من نحن - الأنماط ===== */
+
+.about-hero {
+    background: linear-gradient(135deg, var(--primary-color) 0%, #2563eb 100%);
+    color: var(--white-color);
+    padding: 80px 0 60px;
+}
+
+.about-hero .section-title h1 {
+    font-size: 3rem;
+    font-weight: 900;
+    color: var(--white-color);
+    margin-bottom: 15px;
+}
+
+.about-hero .section-title h1::after {
+    background: var(--accent-color);
+}
+
+.about-hero .section-title p {
+    color: var(--white-color);
+    opacity: 0.95;
+    font-size: 1.2rem;
+}
+
+/* ===== قسم القصة ===== */
+.about-story {
+    background: var(--light-color);
+}
+
+.about-story-content {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.about-story-image {
+    background: linear-gradient(135deg, var(--primary-color) 0%, #2563eb 100%);
+    border-radius: 20px;
+    padding: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: var(--shadow-lg);
+}
+
+.about-story-image i {
+    font-size: 10rem;
+    color: rgba(255, 255, 255, 0.3);
+    animation: float 3s ease-in-out infinite;
+}
+
+.about-story-text h2 {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    margin-bottom: 25px;
+}
+
+.about-story-text p {
+    font-size: 1.1rem;
+    line-height: 1.9;
+    margin-bottom: 20px;
+    color: var(--text-color);
+}
+
+/* ===== قسم الإحصائيات ===== */
+.stats-section {
+    background: var(--white-color);
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.stat-card {
+    background: var(--light-color);
+    padding: 40px 30px;
+    border-radius: 20px;
+    text-align: center;
+    transition: var(--transition);
+    border: 3px solid transparent;
+    position: relative;
+    overflow: hidden;
+}
+
+.stat-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(to left, var(--primary-color), var(--secondary-color));
+    transform: scaleX(0);
+    transition: var(--transition);
+}
+
+.stat-card:hover::before {
+    transform: scaleX(1);
+}
+
+.stat-card:hover {
+    background: var(--white-color);
+    border-color: var(--primary-color);
+    transform: translateY(-10px);
+    box-shadow: var(--shadow-lg);
+}
+
+.stat-card.highlight {
+    background: linear-gradient(135deg, var(--primary-color) 0%, #2563eb 100%);
+    color: var(--white-color);
+    border: none;
+    box-shadow: var(--shadow-lg);
+}
+
+.stat-card.highlight .stat-icon i {
+    color: var(--white-color);
+    opacity: 0.9;
+}
+
+.stat-card.highlight .stat-number,
+.stat-card.highlight .stat-plus,
+.stat-card.highlight .stat-label {
+    color: var(--white-color);
+}
+
+.stat-card.highlight p {
+    color: var(--white-color);
+    opacity: 0.95;
+}
+
+.stat-icon {
+    margin-bottom: 20px;
+}
+
+.stat-icon i {
+    font-size: 3rem;
+    color: var(--primary-color);
+    transition: var(--transition);
+}
+
+.stat-card:hover .stat-icon i {
+    transform: scale(1.2);
+}
+
+.stat-number {
+    font-size: 3.5rem;
+    font-weight: 900;
+    color: var(--primary-color);
+    line-height: 1;
+    margin-bottom: 5px;
+}
+
+.stat-plus {
+    display: inline;
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--secondary-color);
+}
+
+.stat-label {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: var(--dark-color);
+    margin-bottom: 10px;
+}
+
+.stat-card p {
+    font-size: 0.95rem;
+    color: var(--text-color);
+    margin: 0;
+}
+
+/* ===== قسم الرؤية والرسالة ===== */
+.vision-mission {
+    background: var(--light-color);
+}
+
+.vision-mission-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.vm-card {
+    background: var(--white-color);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+    border: 2px solid transparent;
+}
+
+.vm-card:hover {
+    border-color: var(--primary-color);
+    transform: translateY(-10px);
+    box-shadow: var(--shadow-lg);
+}
+
+.vm-icon {
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(135deg, var(--primary-color) 0%, #2563eb 100%);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 25px;
+}
+
+.vm-icon i {
+    font-size: 2.5rem;
+    color: var(--white-color);
+}
+
+.vm-card h3 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    margin-bottom: 20px;
+}
+
+.vm-card p {
+    font-size: 1.05rem;
+    line-height: 1.8;
+    color: var(--text-color);
+}
+
+.vm-card ul {
+    list-style: none;
+    padding: 0;
+}
+
+.vm-card ul li {
+    padding: 10px 0;
+    font-size: 1.05rem;
+    color: var(--text-color);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.vm-card ul li i {
+    color: var(--secondary-color);
+    font-size: 1.2rem;
+}
+
+/* ===== قسم لماذا نحن ===== */
+.why-us {
+    background: var(--white-color);
+}
+
+.why-us-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.why-card {
+    background: var(--light-color);
+    padding: 35px 25px;
+    border-radius: 15px;
+    text-align: center;
+    transition: var(--transition);
+    border: 2px solid transparent;
+}
+
+.why-card:hover {
+    background: var(--white-color);
+    border-color: var(--secondary-color);
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-lg);
+}
+
+.why-card i {
+    font-size: 3rem;
+    color: var(--secondary-color);
+    margin-bottom: 20px;
+    transition: var(--transition);
+}
+
+.why-card:hover i {
+    transform: scale(1.2) rotate(5deg);
+}
+
+.why-card h4 {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    margin-bottom: 12px;
+}
+
+.why-card p {
+    font-size: 1rem;
+    line-height: 1.7;
+    color: var(--text-color);
+    margin: 0;
+}
+
+/* ===== قسم الفريق ===== */
+.team-section {
+    background: var(--light-color);
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.team-card {
+    background: var(--white-color);
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+    border: 2px solid transparent;
+}
+
+.team-card:hover {
+    border-color: var(--primary-color);
+    transform: translateY(-10px);
+    box-shadow: var(--shadow-lg);
+}
+
+.team-image {
+    width: 120px;
+    height: 120px;
+    background: linear-gradient(135deg, var(--primary-color) 0%, #2563eb 100%);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    transition: var(--transition);
+}
+
+.team-card:hover .team-image {
+    transform: scale(1.1);
+}
+
+.team-image i {
+    font-size: 3.5rem;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.team-card h4 {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    margin-bottom: 8px;
+}
+
+.team-role {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--secondary-color);
+    margin-bottom: 10px;
+}
+
+.team-bio {
+    font-size: 0.95rem;
+    color: var(--text-color);
+    margin: 0;
+}
+
+/* ===== قسم الدعوة للعمل ===== */
+.cta-section {
+    background: linear-gradient(135deg, var(--secondary-color) 0%, #059669 100%);
+    color: var(--white-color);
+    text-align: center;
+}
+
+.cta-content h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.cta-content p {
+    font-size: 1.2rem;
+    max-width: 700px;
+    margin: 0 auto 35px;
+    opacity: 0.95;
+}
+
+/* ===== التصميم المتجاوب ===== */
+@media (max-width: 992px) {
+    .about-story-content {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .about-story-image {
+        padding: 50px;
+    }
+
+    .about-story-image i {
+        font-size: 8rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .about-hero .section-title h1 {
+        font-size: 2rem;
+    }
+
+    .about-story-text h2 {
+        font-size: 1.8rem;
+    }
+
+    .about-story-text p {
+        font-size: 1rem;
+    }
+
+    .stat-number {
+        font-size: 2.5rem;
+    }
+
+    .stat-icon i {
+        font-size: 2.5rem;
+    }
+
+    .vm-card {
+        padding: 30px;
+    }
+
+    .team-image {
+        width: 100px;
+        height: 100px;
+    }
+
+    .team-image i {
+        font-size: 3rem;
+    }
+
+    .cta-content h2 {
+        font-size: 2rem;
+    }
+
+    .cta-content p {
+        font-size: 1.1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .about-story-image {
+        padding: 40px;
+    }
+
+    .about-story-image i {
+        font-size: 6rem;
+    }
+
+    .stat-card {
+        padding: 30px 20px;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+}

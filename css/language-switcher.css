@@ -1,0 +1,105 @@
+/* ===== Language Switcher Styles ===== */
+
+.language-switcher {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    background: var(--light-color);
+    border-radius: 50px;
+    padding: 5px;
+}
+
+.lang-btn {
+    padding: 8px 18px;
+    border: none;
+    background: transparent;
+    border-radius: 50px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--text-color);
+    cursor: pointer;
+    transition: var(--transition);
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.lang-btn:hover {
+    background: var(--card-bg);
+    color: var(--primary-color);
+}
+
+.lang-btn.active {
+    background: var(--primary-color);
+    color: #ffffff;
+    box-shadow: var(--shadow);
+}
+
+.lang-btn i {
+    font-size: 1rem;
+}
+
+/* English (LTR) Mode Adjustments */
+html[dir="ltr"] {
+    direction: ltr;
+}
+
+html[dir="ltr"] body {
+    font-family: 'Cairo', 'Arial', sans-serif;
+}
+
+html[dir="ltr"] .section-title h2::after {
+    right: auto;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+html[dir="ltr"] .navbar-menu a::after {
+    right: auto;
+    left: 0;
+}
+
+html[dir="ltr"] .footer-section ul li a i {
+    margin-left: 8px;
+    margin-right: 0;
+    transform: rotate(180deg);
+}
+
+html[dir="ltr"] .social-links a,
+html[dir="ltr"] .social-links-large a {
+    flex-direction: row;
+}
+
+/* Mobile Language Switcher */
+@media (max-width: 768px) {
+    .language-switcher {
+        position: fixed;
+        top: 80px;
+        left: 20px;
+        z-index: 999;
+        box-shadow: var(--shadow-lg);
+    }
+    
+    html[dir="rtl"] .language-switcher {
+        left: auto;
+        right: 20px;
+    }
+    
+    .lang-btn {
+        padding: 6px 14px;
+        font-size: 0.85rem;
+    }
+}
+
+/* Google Fonts for English */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&display=swap');
+
+html[dir="ltr"] body {
+    font-family: 'Inter', 'Cairo', sans-serif;
+}
+
+html[dir="ltr"] .navbar-logo span,
+html[dir="ltr"] .section-title h2,
+html[dir="ltr"] .hero-content h1 {
+    font-family: 'Inter', sans-serif;
+}

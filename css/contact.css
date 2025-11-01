@@ -1,0 +1,481 @@
+/* ===== صفحة تواصل معنا - الأنماط ===== */
+
+.contact-hero {
+    background: linear-gradient(135deg, var(--primary-color) 0%, #2563eb 100%);
+    color: var(--white-color);
+    padding: 80px 0 60px;
+}
+
+.contact-hero .section-title h1 {
+    font-size: 3rem;
+    font-weight: 900;
+    color: var(--white-color);
+    margin-bottom: 15px;
+}
+
+.contact-hero .section-title h1::after {
+    background: var(--accent-color);
+}
+
+.contact-hero .section-title p {
+    color: var(--white-color);
+    opacity: 0.95;
+    font-size: 1.2rem;
+}
+
+/* ===== معلومات الاتصال السريعة ===== */
+.contact-info-quick {
+    background: var(--white-color);
+    margin-top: -50px;
+    position: relative;
+    z-index: 10;
+}
+
+.quick-info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.quick-info-card {
+    background: var(--white-color);
+    padding: 30px 20px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: var(--shadow-lg);
+    transition: var(--transition);
+    border: 2px solid transparent;
+}
+
+.quick-info-card:hover {
+    border-color: var(--primary-color);
+    transform: translateY(-10px);
+}
+
+.quick-info-icon {
+    width: 70px;
+    height: 70px;
+    background: linear-gradient(135deg, var(--primary-color) 0%, #2563eb 100%);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    transition: var(--transition);
+}
+
+.quick-info-card:hover .quick-info-icon {
+    transform: scale(1.1) rotate(5deg);
+}
+
+.quick-info-icon i {
+    font-size: 2rem;
+    color: var(--white-color);
+}
+
+.quick-info-card h3 {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    margin-bottom: 12px;
+}
+
+.quick-info-card p {
+    font-size: 1rem;
+    color: var(--text-color);
+    margin-bottom: 5px;
+}
+
+/* ===== القسم الرئيسي للاتصال ===== */
+.contact-main {
+    background: var(--light-color);
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 40px;
+    margin-top: 50px;
+}
+
+/* ===== نموذج الاتصال ===== */
+.contact-form-wrapper {
+    background: var(--white-color);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: var(--shadow);
+}
+
+.contact-form-wrapper h2 {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+.contact-form-wrapper > p {
+    color: var(--text-color);
+    margin-bottom: 30px;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--dark-color);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.form-group label i {
+    color: var(--primary-color);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    padding: 14px 18px;
+    border: 2px solid var(--border-color);
+    border-radius: 10px;
+    font-size: 1rem;
+    font-family: 'Cairo', sans-serif;
+    transition: var(--transition);
+    background: var(--white-color);
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(30, 58, 138, 0.1);
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.btn-submit {
+    width: 100%;
+    padding: 16px;
+    font-size: 1.1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.form-success {
+    display: none;
+    background: linear-gradient(135deg, var(--secondary-color) 0%, #059669 100%);
+    color: var(--white-color);
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.form-success.show {
+    display: block;
+    animation: slideDown 0.5s ease;
+}
+
+.form-success i {
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+
+.form-success h3 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+.form-success p {
+    font-size: 1rem;
+    opacity: 0.95;
+}
+
+/* ===== معلومات الاتصال التفصيلية ===== */
+.contact-details {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.contact-details h2 {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+.contact-detail-item {
+    background: var(--white-color);
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: var(--shadow);
+    display: flex;
+    gap: 20px;
+    transition: var(--transition);
+}
+
+.contact-detail-item:hover {
+    transform: translateX(-5px);
+    box-shadow: var(--shadow-lg);
+}
+
+.detail-icon {
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, var(--primary-color) 0%, #2563eb 100%);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.detail-icon i {
+    font-size: 1.8rem;
+    color: var(--white-color);
+}
+
+.detail-content h4 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    margin-bottom: 8px;
+}
+
+.detail-content p {
+    font-size: 0.95rem;
+    line-height: 1.7;
+    color: var(--text-color);
+    margin: 0;
+}
+
+.social-media-section {
+    background: var(--white-color);
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: var(--shadow);
+}
+
+.social-media-section h4 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    margin-bottom: 15px;
+}
+
+.social-links-large {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.social-links-large a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 15px;
+    background: var(--light-color);
+    border-radius: 10px;
+    transition: var(--transition);
+    border: 2px solid transparent;
+}
+
+.social-links-large a:hover {
+    background: var(--primary-color);
+    color: var(--white-color);
+    border-color: var(--primary-color);
+    transform: translateX(-3px);
+}
+
+.social-links-large a i {
+    font-size: 1.3rem;
+}
+
+.social-links-large a span {
+    font-size: 0.95rem;
+    font-weight: 600;
+}
+
+/* ===== قسم الخريطة ===== */
+.map-section {
+    background: var(--white-color);
+    padding: 80px 0;
+}
+
+.map-wrapper {
+    margin-top: 40px;
+    box-shadow: var(--shadow-lg);
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+/* ===== قسم الأسئلة الشائعة ===== */
+.faq-section {
+    background: var(--light-color);
+}
+
+.faq-container {
+    max-width: 900px;
+    margin: 50px auto 0;
+}
+
+.faq-item {
+    background: var(--white-color);
+    border-radius: 15px;
+    margin-bottom: 15px;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+    transition: var(--transition);
+}
+
+.faq-item:hover {
+    box-shadow: var(--shadow-lg);
+}
+
+.faq-question {
+    padding: 25px 30px;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    transition: var(--transition);
+}
+
+.faq-question:hover {
+    background: var(--light-color);
+}
+
+.faq-question h4 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--primary-color);
+    margin: 0;
+}
+
+.faq-question i {
+    font-size: 1.2rem;
+    color: var(--primary-color);
+    transition: var(--transition);
+}
+
+.faq-item.active .faq-question i {
+    transform: rotate(180deg);
+}
+
+.faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+}
+
+.faq-item.active .faq-answer {
+    max-height: 500px;
+}
+
+.faq-answer p {
+    padding: 0 30px 25px;
+    margin: 0;
+    font-size: 1rem;
+    line-height: 1.8;
+    color: var(--text-color);
+}
+
+/* ===== التصميم المتجاوب ===== */
+@media (max-width: 992px) {
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .contact-hero .section-title h1 {
+        font-size: 2rem;
+    }
+
+    .quick-info-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .quick-info-card {
+        padding: 20px 15px;
+    }
+
+    .quick-info-icon {
+        width: 60px;
+        height: 60px;
+    }
+
+    .quick-info-icon i {
+        font-size: 1.5rem;
+    }
+
+    .contact-form-wrapper {
+        padding: 30px 20px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+
+    .social-links-large {
+        grid-template-columns: 1fr;
+    }
+
+    .faq-question {
+        padding: 20px;
+    }
+
+    .faq-answer p {
+        padding: 0 20px 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .contact-hero .section-title h1 {
+        font-size: 1.7rem;
+    }
+
+    .quick-info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-form-wrapper h2,
+    .contact-details h2 {
+        font-size: 1.6rem;
+    }
+
+    .contact-detail-item {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .detail-icon {
+        margin: 0 auto;
+    }
+}

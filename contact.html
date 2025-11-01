@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="تواصل معنا - مسارات الديرة جاهزون للإجابة على استفساراتك وخدمتك">
+    <title>تواصل معنا - مسارات الديرة</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/language-switcher.css">
+    <link rel="stylesheet" href="css/contact.css">
+    <link rel="stylesheet" href="css/hero-animations.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚚</text></svg>">
+</head>
+
+<body>
+
+    <!-- ===== شريط التنقل ===== -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-logo">
+                <i class="fas fa-shipping-fast"></i>
+                <span>مسارات الديرة</span>
+            </div>
+
+            <ul class="navbar-menu" id="navbarMenu">
+                <li><a href="index.html" data-i18n="nav.home">الرئيسية</a></li>
+                <li><a href="gallery.html" data-i18n="nav.gallery">معرض الصور</a></li>
+                <li><a href="about.html" data-i18n="nav.about">من نحن</a></li>
+                <li><a href="contact.html" data-i18n="nav.contact">تواصل معنا</a></li>
+                <li class="navbar-register">
+                    <button class="btn btn-accent" id="registerBtn" data-i18n="nav.register">سجل الآن</button>
+                </li>
+                <!-- ✨ Language Switcher ✨ -->
+                <li>
+                    <div class="language-switcher">
+                        <button class="lang-btn active" data-lang="ar">
+                            <i class="fas fa-globe"></i> عربي
+                        </button>
+                        <button class="lang-btn" data-lang="en">
+                            <i class="fas fa-globe"></i> English
+                        </button>
+                    </div>
+                </li>
+            </ul>
+
+            <button class="navbar-toggle" id="navbarToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ===== Modal التسجيل ===== -->
+    <div class="register-modal" id="registerModal">
+        <div class="modal-content">
+            <span class="modal-close" id="modalClose">&times;</span>
+            <h2 class="modal-title" data-i18n="modal.title">انضم إلى عائلة مسارات الديرة</h2>
+            <div class="register-options">
+                <a href="#" class="register-option"
+                    onclick="alert('سيتم إضافة رابط التسجيل للشركات قريباً'); return false;">
+                    <i class="fas fa-building"></i>
+                    <h3 data-i18n="modal.company">سجل كشركة</h3>
+                    <p data-i18n="modal.company_desc">انضم كشريك تجاري واستفد من خدماتنا اللوجستية المتكاملة</p>
+                </a>
+                <a href="https://forms.gle/ies7FeVGXP74ytzW9" target="_blank" class="register-option">
+                    <i class="fas fa-user-tie"></i>
+                    <h3 data-i18n="modal.driver">سجل كمندوب</h3>
+                    <p data-i18n="modal.driver_desc">كن جزءاً من فريق الكباتن والمناديب المحترفين</p>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== قسم البطل ===== -->
+    <section class="contact-hero">
+        <!-- Animated Circles -->
+        <div class="hero-animated-circles">
+            <div class="hero-circle"></div>
+            <div class="hero-circle"></div>
+            <div class="hero-circle"></div>
+            <div class="hero-circle"></div>
+        </div>
+        <!-- Waves -->
+        <div class="hero-waves">
+            <div class="hero-wave"></div>
+            <div class="hero-wave"></div>
+            <div class="hero-wave"></div>
+        </div>
+        <div class="container">
+            <div class="section-title">
+                <h1 data-i18n="contact.title">تواصل معنا</h1>
+                <p data-i18n="contact.subtitle">نحن هنا للإجابة على جميع استفساراتك وخدمتك على مدار الساعة</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== معلومات الاتصال السريعة ===== -->
+    <section class="section contact-info-quick">
+        <div class="container">
+            <div class="quick-info-grid">
+                <div class="quick-info-card">
+                    <div class="quick-info-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <h3 data-i18n="contact.quick1_title">اتصل بنا</h3>
+                    <p>920000000</p>
+                    <p data-i18n="contact.quick1_desc">متاح 24/7</p>
+                </div>
+
+                <div class="quick-info-card">
+                    <div class="quick-info-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3 data-i18n="contact.quick2_title">راسلنا</h3>
+                    <p>info@masarat.sa</p>
+                    <p>support@masarat.sa</p>
+                </div>
+
+                <div class="quick-info-card">
+                    <div class="quick-info-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3 data-i18n="contact.quick3_title">أوقات العمل</h3>
+                    <p data-i18n="contact.quick3_days">الأحد - الخميس</p>
+                    <p data-i18n="contact.quick3_hours">8 صباحاً - 10 مساءً</p>
+                </div>
+
+                <div class="quick-info-card">
+                    <div class="quick-info-icon">
+                        <i class="fas fa-location-dot"></i>
+                    </div>
+                    <h3 data-i18n="contact.quick4_title">المقر الرئيسي</h3>
+                    <p data-i18n="contact.quick4_city">الرياض، حي العليا</p>
+                    <p data-i18n="contact.quick4_street">طريق الملك فهد</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== نموذج الاتصال والخريطة ===== -->
+    <section class="section contact-main">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- نموذج الاتصال -->
+                <div class="contact-form-wrapper">
+                    <h2>أرسل لنا رسالة</h2>
+                    <p>املأ النموذج وسنتواصل معك في أقرب وقت ممكن</p>
+
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">
+                                    <i class="fas fa-user"></i>
+                                    الاسم الكامل
+                                </label>
+                                <input type="text" id="name" name="name" required placeholder="أدخل اسمك الكامل">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="phone">
+                                    <i class="fas fa-phone"></i>
+                                    رقم الجوال
+                                </label>
+                                <input type="tel" id="phone" name="phone" required placeholder="05xxxxxxxx">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">
+                                <i class="fas fa-envelope"></i>
+                                البريد الإلكتروني
+                            </label>
+                            <input type="email" id="email" name="email" required placeholder="example@email.com">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">
+                                <i class="fas fa-tag"></i>
+                                الموضوع
+                            </label>
+                            <select id="subject" name="subject" required>
+                                <option value="">اختر الموضوع</option>
+                                <option value="general">استفسار عام</option>
+                                <option value="partnership">الشراكات التجارية</option>
+                                <option value="join">الانضمام كمندوب</option>
+                                <option value="complaint">شكوى أو اقتراح</option>
+                                <option value="technical">مشكلة تقنية</option>
+                                <option value="other">أخرى</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">
+                                <i class="fas fa-message"></i>
+                                رسالتك
+                            </label>
+                            <textarea id="message" name="message" rows="5" required
+                                placeholder="اكتب رسالتك هنا..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-submit">
+                            <i class="fas fa-paper-plane"></i>
+                            إرسال الرسالة
+                        </button>
+                    </form>
+
+                    <div class="form-success" id="formSuccess">
+                        <i class="fas fa-check-circle"></i>
+                        <h3>تم إرسال رسالتك بنجاح!</h3>
+                        <p>شكراً لتواصلك معنا. سنقوم بالرد عليك في أقرب وقت ممكن.</p>
+                    </div>
+                </div>
+
+                <!-- معلومات الاتصال التفصيلية -->
+                <div class="contact-details">
+                    <h2>معلومات الاتصال</h2>
+
+                    <div class="contact-detail-item">
+                        <div class="detail-icon">
+                            <i class="fas fa-building"></i>
+                        </div>
+                        <div class="detail-content">
+                            <h4>المقر الرئيسي</h4>
+                            <p>طريق الملك فهد، حي العليا<br>الرياض 12211، المملكة العربية السعودية</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-detail-item">
+                        <div class="detail-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="detail-content">
+                            <h4>أرقام التواصل</h4>
+                            <p>الخط الساخن: 920000000<br>واتساب: 0500000000<br>فاكس: 011-4567890</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-detail-item">
+                        <div class="detail-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="detail-content">
+                            <h4>البريد الإلكتروني</h4>
+                            <p>استفسارات عامة: info@masarat.sa<br>الدعم الفني: support@masarat.sa<br>الشراكات:
+                                partners@masarat.sa</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-detail-item">
+                        <div class="detail-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="detail-content">
+                            <h4>ساعات العمل</h4>
+                            <p>الأحد - الخميس: 8:00 ص - 10:00 م<br>الجمعة - السبت: 10:00 ص - 6:00 م<br>خدمة العملاء
+                                متاحة 24/7</p>
+                        </div>
+                    </div>
+
+                    <div class="social-media-section">
+                        <h4>تابعنا على</h4>
+                        <div class="social-links-large">
+                            <a href="#" aria-label="Facebook">
+                                <i class="fab fa-facebook-f"></i>
+                                <span>Facebook</span>
+                            </a>
+                            <a href="#" aria-label="Twitter">
+                                <i class="fab fa-twitter"></i>
+                                <span>Twitter</span>
+                            </a>
+                            <a href="#" aria-label="Instagram">
+                                <i class="fab fa-instagram"></i>
+                                <span>Instagram</span>
+                            </a>
+                            <a href="#" aria-label="LinkedIn">
+                                <i class="fab fa-linkedin-in"></i>
+                                <span>LinkedIn</span>
+                            </a>
+                            <a href="#" aria-label="Snapchat">
+                                <i class="fab fa-snapchat-ghost"></i>
+                                <span>Snapchat</span>
+                            </a>
+                            <a href="#" aria-label="TikTok">
+                                <i class="fab fa-tiktok"></i>
+                                <span>TikTok</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== قسم الخريطة ===== -->
+    <section class="map-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>موقعنا على الخريطة</h2>
+                <p>زورنا في مقرنا الرئيسي في المملكة </p>
+            </div>
+
+            <div class="map-wrapper">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d227.5122913372055!2d47.3145544!3d24.1648348!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6305dffed2ffd4c5%3A0x9b1969457fe1d4f8!2z2LTYsdmD2Kkg2YXYs9in2LHYp9iqINin2YTYr9mK2LHYqSDZhNmE2K7Yr9mF2KfYqiDYp9mE2YTZiNis2LPYqtmK2Kk!5e0!3m2!1sar!2seg!4v1761410910151!5m2!1sar!2seg"
+                    width="100%" height="450" style="border:0; border-radius: 15px;" allowfullscreen="" loading="lazy">
+                </iframe>
+
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== قسم الأسئلة الشائعة ===== -->
+    <section class="section faq-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>الأسئلة الشائعة</h2>
+                <p>إجابات على أكثر الأسئلة شيوعاً</p>
+            </div>
+
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>كيف يمكنني تتبع طلبي؟</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>يمكنك تتبع طلبك بسهولة من خلال تطبيق مسارات الديرة أو عبر موقعنا الإلكتروني باستخدام رقم
+                            الطلب المرسل إليك عبر الرسائل النصية.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>ما هي المناطق التي تغطيها خدماتكم؟</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>نغطي أكثر من 50 مدينة ومنطقة في المملكة العربية السعودية، بما في ذلك الرياض، جدة، الدمام، مكة
+                            المكرمة، المدينة المنورة، وجميع المدن الرئيسية الأخرى.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>كيف يمكنني الانضمام كمندوب توصيل؟</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>يمكنك التسجيل من خلال الضغط على زر "سجل الآن" واختيار "سجل كمندوب"، أو التواصل معنا مباشرة
+                            عبر الأرقام المذكورة أعلاه.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>ما هي تكلفة خدمات التوصيل؟</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>تختلف التكلفة حسب المسافة، الوزن، ونوع الخدمة. يمكنك الحصول على عرض سعر مخصص من خلال التواصل
+                            مع فريق المبيعات.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>هل توفرون خدمة التوصيل في نفس اليوم؟</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>نعم، نوفر خدمة التوصيل في نفس اليوم داخل المدن الرئيسية بمتوسط وقت 30 دقيقة للطلبات العاجلة.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== التذييل ===== -->
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section" data-aos="fade-up" data-aos-delay="100">
+                    <h3 data-i18n="footer.about_title">عن مسارات الديرة</h3>
+                    <p data-i18n="footer.about_desc">شركة رائدة في مجال خدمات التوصيل واللوجستيات في المملكة العربية
+                        السعودية منذ عام 2015. نقدم حلولاً متكاملة للشركات والأفراد بأعلى معايير الجودة.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-section" data-aos="fade-up" data-aos-delay="200">
+                    <h3 data-i18n="footer.quick_links">روابط سريعة</h3>
+                    <ul>
+                        <li><a href="index.html"><i class="fas fa-chevron-left"></i> <span
+                                    data-i18n="nav.home">الرئيسية</span></a></li>
+                        <li><a href="gallery.html"><i class="fas fa-chevron-left"></i> <span
+                                    data-i18n="nav.gallery">معرض الصور</span></a></li>
+                        <li><a href="about.html"><i class="fas fa-chevron-left"></i> <span data-i18n="nav.about">من
+                                    نحن</span></a></li>
+                        <li><a href="contact.html"><i class="fas fa-chevron-left"></i> <span
+                                    data-i18n="nav.contact">تواصل معنا</span></a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section" data-aos="fade-up" data-aos-delay="300">
+                    <h3 data-i18n="footer.services">خدماتنا</h3>
+                    <ul>
+                        <li><a href="#"><i class="fas fa-chevron-left"></i> <span data-i18n="footer.service1">التوصيل
+                                    السريع</span></a></li>
+                        <li><a href="#"><i class="fas fa-chevron-left"></i> <span data-i18n="footer.service2">الشحن
+                                    الداخلي</span></a></li>
+                        <li><a href="#"><i class="fas fa-chevron-left"></i> <span data-i18n="footer.service3">الحلول
+                                    اللوجستية</span></a></li>
+                        <li><a href="#"><i class="fas fa-chevron-left"></i> <span data-i18n="footer.service4">التخزين
+                                    والتوزيع</span></a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section" data-aos="fade-up" data-aos-delay="400">
+                    <h3 data-i18n="footer.contact">تواصل معنا</h3>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> 920000000</li>
+                        <li><i class="fas fa-envelope"></i> info@masarat.sa</li>
+                        <li><i class="fas fa-location-dot"></i> الرياض، المملكة العربية السعودية</li>
+                        <li><i class="fas fa-clock"></i> الأحد - الخميس: 8 صباحاً - 10 مساءً</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 مسارات الديرة. <span data-i18n="footer.copyright">جميع الحقوق محفوظة.</span></p>
+            </div>
+        </div>
+    </footer>
+    <!-- JavaScript -->
+    <script src="js/translations-enhanced.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/contact.js"></script>
+</body>
+
+</html>

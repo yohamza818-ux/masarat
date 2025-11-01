@@ -1,0 +1,247 @@
+/* ===== Dynamic Hero Background Animations ===== */
+
+/* Base Hero Gradient Animation */
+.about-hero,
+.contact-hero,
+.gallery-hero {
+    position: relative;
+    overflow: hidden;
+}
+
+/* Animated Gradient Background */
+.about-hero::before,
+.contact-hero::before,
+.gallery-hero::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: linear-gradient(
+        45deg,
+        #1e3a8a 0%,
+        #2563eb 25%,
+        #3b82f6 50%,
+        #2563eb 75%,
+        #1e3a8a 100%
+    );
+    animation: gradientShift 15s ease infinite;
+    z-index: 0;
+}
+
+@keyframes gradientShift {
+    0%, 100% {
+        transform: translate(0, 0) rotate(0deg);
+    }
+    25% {
+        transform: translate(-5%, 5%) rotate(90deg);
+    }
+    50% {
+        transform: translate(-10%, 10%) rotate(180deg);
+    }
+    75% {
+        transform: translate(-5%, 5%) rotate(270deg);
+    }
+}
+
+/* Floating Particles */
+.about-hero::after,
+.contact-hero::after,
+.gallery-hero::after {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background-image: 
+        radial-gradient(circle at 20% 30%, rgba(255, 255, 255, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 80% 70%, rgba(255, 255, 255, 0.08) 0%, transparent 50%),
+        radial-gradient(circle at 40% 80%, rgba(255, 255, 255, 0.06) 0%, transparent 50%);
+    animation: particleFloat 20s ease-in-out infinite;
+    z-index: 1;
+}
+
+@keyframes particleFloat {
+    0%, 100% {
+        transform: translate(0, 0);
+        opacity: 0.5;
+    }
+    25% {
+        transform: translate(20px, -30px);
+        opacity: 0.8;
+    }
+    50% {
+        transform: translate(-20px, -50px);
+        opacity: 0.6;
+    }
+    75% {
+        transform: translate(30px, -20px);
+        opacity: 0.7;
+    }
+}
+
+/* Animated Circles */
+.hero-animated-circles {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    overflow: hidden;
+    z-index: 1;
+    pointer-events: none;
+}
+
+.hero-circle {
+    position: absolute;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.05);
+    border: 2px solid rgba(255, 255, 255, 0.1);
+    animation: circleFloat 20s ease-in-out infinite;
+}
+
+.hero-circle:nth-child(1) {
+    width: 300px;
+    height: 300px;
+    top: -150px;
+    left: 10%;
+    animation-duration: 18s;
+    animation-delay: 0s;
+}
+
+.hero-circle:nth-child(2) {
+    width: 200px;
+    height: 200px;
+    top: 50%;
+    right: 15%;
+    animation-duration: 22s;
+    animation-delay: 3s;
+}
+
+.hero-circle:nth-child(3) {
+    width: 150px;
+    height: 150px;
+    bottom: 10%;
+    left: 20%;
+    animation-duration: 16s;
+    animation-delay: 6s;
+}
+
+.hero-circle:nth-child(4) {
+    width: 250px;
+    height: 250px;
+    top: 20%;
+    right: 5%;
+    animation-duration: 20s;
+    animation-delay: 2s;
+}
+
+@keyframes circleFloat {
+    0%, 100% {
+        transform: translate(0, 0) scale(1);
+        opacity: 0.3;
+    }
+    25% {
+        transform: translate(30px, -50px) scale(1.1);
+        opacity: 0.5;
+    }
+    50% {
+        transform: translate(-40px, -80px) scale(0.9);
+        opacity: 0.4;
+    }
+    75% {
+        transform: translate(50px, -30px) scale(1.05);
+        opacity: 0.6;
+    }
+}
+
+/* Wave Animation */
+.hero-waves {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 100px;
+    z-index: 1;
+    overflow: hidden;
+}
+
+.hero-wave {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 200%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 50%;
+    animation: waveMotion 12s ease-in-out infinite;
+}
+
+.hero-wave:nth-child(1) {
+    animation-duration: 10s;
+    opacity: 0.3;
+}
+
+.hero-wave:nth-child(2) {
+    animation-duration: 14s;
+    animation-delay: 2s;
+    opacity: 0.2;
+}
+
+.hero-wave:nth-child(3) {
+    animation-duration: 18s;
+    animation-delay: 4s;
+    opacity: 0.1;
+}
+
+@keyframes waveMotion {
+    0%, 100% {
+        transform: translateX(0) translateY(0);
+    }
+    50% {
+        transform: translateX(-25%) translateY(-10px);
+    }
+}
+
+/* Ensure content is above animations */
+.about-hero .container,
+.contact-hero .container,
+.gallery-hero .container,
+.about-hero .section-title,
+.contact-hero .section-title,
+.gallery-hero .section-title {
+    position: relative;
+    z-index: 10;
+}
+
+/* Dark Theme Adjustments */
+[data-theme="dark"] .about-hero::before,
+[data-theme="dark"] .contact-hero::before,
+[data-theme="dark"] .gallery-hero::before {
+    background: linear-gradient(
+        45deg,
+        #1e293b 0%,
+        #334155 25%,
+        #475569 50%,
+        #334155 75%,
+        #1e293b 100%
+    );
+}
+
+[data-theme="dark"] .hero-circle {
+    background: rgba(96, 165, 250, 0.05);
+    border-color: rgba(96, 165, 250, 0.1);
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .hero-circle {
+        display: none;
+    }
+    
+    .hero-waves {
+        height: 60px;
+    }
+}

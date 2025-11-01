@@ -1,0 +1,361 @@
+/* ===== Customer Feedback / Testimonials Section ===== */
+/* Inspired by Laracasts Wall of Love - Seamless Infinite Scroll */
+
+.testimonials-section {
+    background: var(--light-color);
+    padding: 80px 0;
+    overflow: hidden;
+    position: relative;
+}
+
+[data-theme="dark"] .testimonials-section {
+    background: #1e293b;
+}
+
+.testimonials-section .section-title {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.testimonials-section .section-title h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--dark-color);
+    margin-bottom: 15px;
+    position: relative;
+    display: inline-block;
+}
+
+.testimonials-section .section-title h2::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    right: 50%;
+    transform: translateX(50%);
+    width: 80px;
+    height: 4px;
+    background: linear-gradient(to left, var(--primary-color), var(--secondary-color));
+    border-radius: 2px;
+}
+
+.testimonials-section .section-title p {
+    font-size: 1.1rem;
+    color: var(--text-color);
+    max-width: 600px;
+    margin: 20px auto 0;
+}
+
+/* Marquee Container - Fixed overflow and positioning */
+.testimonials-marquee-container {
+    width: 100%;
+    overflow: hidden;
+    padding: 20px 0;
+    position: relative;
+}
+
+/* Marquee Wrapper - Contains the scrolling row */
+.testimonials-marquee-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+
+/* Single Marquee Row - THE KEY TO SEAMLESS SCROLLING */
+.testimonials-marquee-row {
+    display: flex;
+    gap: 20px;
+    width: fit-content;
+    /* 
+     * CRITICAL: Animation moves from 0 to -50%
+     * Because we duplicate content, moving -50% brings us back to the start visually
+     * This creates the seamless infinite loop effect
+     */
+    animation: scroll-left-seamless 60s linear infinite;
+    will-change: transform; /* Performance optimization */
+}
+
+/* Pause animation on hover (entire container) */
+.testimonials-marquee-container:hover .testimonials-marquee-row {
+    animation-play-state: paused;
+}
+
+/* Testimonial Card - Thinner design like Laracasts */
+.testimonial-card {
+    flex: 0 0 auto;
+    width: 350px; /* Thin, elegant card width */
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 28px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+    border: 1px solid rgba(0, 0, 0, 0.06);
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+[data-theme="dark"] .testimonial-card {
+    background: linear-gradient(135deg, #1e293b 0%, #334155 100%);
+    border: 1px solid #334155;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* Accent bar on top - appears on hover */
+.testimonial-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.4s ease;
+}
+
+.testimonial-card:hover::before {
+    transform: scaleX(1);
+}
+
+/* Elegant hover effect */
+.testimonial-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12);
+    border-color: var(--primary-color);
+}
+
+[data-theme="dark"] .testimonial-card:hover {
+    background: linear-gradient(135deg, #334155 0%, #475569 100%);
+    box-shadow: 0 12px 24px rgba(96, 165, 250, 0.15);
+}
+
+/* Quote Icon - Subtle and elegant */
+.testimonial-quote {
+    font-size: 2rem;
+    color: var(--primary-color);
+    opacity: 0.15;
+    line-height: 1;
+    margin-bottom: 12px;
+    align-self: flex-start;
+}
+
+/* Rating Stars */
+.testimonial-rating {
+    display: flex;
+    gap: 4px;
+    margin-bottom: 16px;
+}
+
+.testimonial-rating i {
+    color: #FFC107;
+    font-size: 0.95rem;
+}
+
+[data-theme="dark"] .testimonial-rating i {
+    color: #FFD54F;
+}
+
+/* Testimonial Text - Main content */
+.testimonial-text {
+    font-size: 1rem;
+    line-height: 1.7;
+    color: #4b5563;
+    margin-bottom: 24px;
+    flex-grow: 1;
+    font-style: normal; /* Remove italic for cleaner look */
+}
+
+[data-theme="dark"] .testimonial-text {
+    color: #cbd5e1;
+}
+
+/* Customer Info Section */
+.testimonial-customer {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+[data-theme="dark"] .testimonial-customer {
+    border-top-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Customer Avatar */
+.customer-avatar {
+    flex-shrink: 0;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    font-size: 1.1rem;
+    font-weight: 700;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    text-transform: uppercase;
+}
+
+.customer-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+/* Customer Details */
+.customer-details {
+    flex: 1;
+    min-width: 0; /* Allows text truncation */
+}
+
+.customer-name {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #1f2937;
+    margin-bottom: 4px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+[data-theme="dark"] .customer-name {
+    color: #f1f5f9;
+}
+
+.customer-role {
+    font-size: 0.9rem;
+    color: #6b7280;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+[data-theme="dark"] .customer-role {
+    color: #94a3b8;
+}
+
+/* ===== SEAMLESS INFINITE SCROLL ANIMATION ===== */
+@keyframes scroll-left-seamless {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        /* Move exactly 50% because content is duplicated */
+        transform: translateX(-50%);
+    }
+}
+
+/* Fade edges effect - Creates elegant fade at edges */
+.testimonials-marquee-container::before,
+.testimonials-marquee-container::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    width: 150px;
+    height: 100%;
+    z-index: 10;
+    pointer-events: none;
+}
+
+.testimonials-marquee-container::before {
+    left: 0;
+    background: linear-gradient(to right, var(--light-color), transparent);
+}
+
+.testimonials-marquee-container::after {
+    right: 0;
+    background: linear-gradient(to left, var(--light-color), transparent);
+}
+
+[data-theme="dark"] .testimonials-marquee-container::before {
+    background: linear-gradient(to right, #1e293b, transparent);
+}
+
+[data-theme="dark"] .testimonials-marquee-container::after {
+    background: linear-gradient(to left, #1e293b, transparent);
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 992px) {
+    .testimonial-card {
+        width: 320px;
+        padding: 24px;
+    }
+    
+    .testimonials-section .section-title h2 {
+        font-size: 2rem;
+    }
+    
+    .testimonials-marquee-row {
+        animation-duration: 50s;
+    }
+}
+
+@media (max-width: 768px) {
+    .testimonial-card {
+        width: 300px;
+        padding: 22px;
+    }
+    
+    .testimonials-section {
+        padding: 60px 0;
+    }
+    
+    .testimonials-section .section-title h2 {
+        font-size: 1.8rem;
+    }
+    
+    .testimonials-marquee-row {
+        animation-duration: 45s;
+    }
+    
+    .testimonials-marquee-container::before,
+    .testimonials-marquee-container::after {
+        width: 80px;
+    }
+}
+
+@media (max-width: 480px) {
+    .testimonial-card {
+        width: 280px;
+        padding: 20px;
+    }
+    
+    .testimonial-text {
+        font-size: 0.95rem;
+        line-height: 1.65;
+    }
+    
+    .customer-name {
+        font-size: 1rem;
+    }
+    
+    .customer-role {
+        font-size: 0.85rem;
+    }
+    
+    .testimonials-marquee-row {
+        animation-duration: 40s;
+    }
+    
+    .testimonials-marquee-container::before,
+    .testimonials-marquee-container::after {
+        width: 50px;
+    }
+}
+
+/* Performance optimizations */
+.testimonials-marquee-row {
+    backface-visibility: hidden;
+    perspective: 1000px;
+}
+
+.testimonial-card {
+    backface-visibility: hidden;
+}

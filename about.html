@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="من نحن - تعرف على مسارات الديرة، رؤيتنا، رسالتنا، وقصة نجاحنا في مجال التوصيل واللوجستيات">
+    <title>من نحن - مسارات الديرة</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/language-switcher.css">
+    <link rel="stylesheet" href="css/about.css">
+    <link rel="stylesheet" href="css/hero-animations.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚚</text></svg>">
+</head>
+
+<body>
+
+    <!-- ===== شريط التنقل ===== -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-logo">
+                <i class="fas fa-shipping-fast"></i>
+                <span>مسارات الديرة</span>
+            </div>
+
+            <ul class="navbar-menu" id="navbarMenu">
+                <li><a href="index.html" data-i18n="nav.home">الرئيسية</a></li>
+                <li><a href="gallery.html" data-i18n="nav.gallery">معرض الصور</a></li>
+                <li><a href="about.html" data-i18n="nav.about">من نحن</a></li>
+                <li><a href="contact.html" data-i18n="nav.contact">تواصل معنا</a></li>
+                <li class="navbar-register">
+                    <button class="btn btn-accent" id="registerBtn" data-i18n="nav.register">سجل الآن</button>
+                </li>
+                <!-- ✨ Language Switcher - NOW VISIBLE ON ALL PAGES ✨ -->
+               
+                <!-- ✨ Language Switcher ✨ -->
+                <li>
+                    <div class="language-switcher">
+                        <button class="lang-btn active" data-lang="ar">
+                            <i class="fas fa-globe"></i> عربي
+                        </button>
+                        <button class="lang-btn" data-lang="en">
+                            <i class="fas fa-globe"></i> English
+                        </button>
+                    </div>
+                </li>
+            </ul>
+
+            <button class="navbar-toggle" id="navbarToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ===== Modal التسجيل ===== -->
+    <div class="register-modal" id="registerModal">
+        <div class="modal-content">
+            <span class="modal-close" id="modalClose">&times;</span>
+            <h2 class="modal-title" data-i18n="modal.title">انضم إلى عائلة مسارات الديرة</h2>
+            <div class="register-options">
+                <a href="#" class="register-option"
+                    onclick="alert('سيتم إضافة رابط التسجيل للشركات قريباً'); return false;">
+                    <i class="fas fa-building"></i>
+                    <h3 data-i18n="modal.company">سجل كشركة</h3>
+                    <p data-i18n="modal.company_desc">انضم كشريك تجاري واستفد من خدماتنا اللوجستية المتكاملة</p>
+                </a>
+                <a href="https://forms.gle/ies7FeVGXP74ytzW9" target="_blank" class="register-option">
+                    <i class="fas fa-user-tie"></i>
+                    <h3 data-i18n="modal.driver">سجل كمندوب</h3>
+                    <p data-i18n="modal.driver_desc">كن جزءاً من فريق الكباتن والمناديب المحترفين</p>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== قسم البطل ===== -->
+    <section class="about-hero">
+        <!-- Animated Circles -->
+        <div class="hero-animated-circles">
+            <div class="hero-circle"></div>
+            <div class="hero-circle"></div>
+            <div class="hero-circle"></div>
+            <div class="hero-circle"></div>
+        </div>
+        <!-- Waves -->
+        <div class="hero-waves">
+            <div class="hero-wave"></div>
+            <div class="hero-wave"></div>
+            <div class="hero-wave"></div>
+        </div>
+        <div class="container">
+            <div class="section-title">
+                <h1 data-i18n="about.title">من نحن</h1>
+                <p data-i18n="about.subtitle">تعرف على قصتنا ورؤيتنا في تطوير قطاع التوصيل واللوجستيات</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== قسم نبذة عن الشركة ===== -->
+    <section class="section about-story">
+        <div class="container">
+            <div class="about-story-content">
+                <div class="about-story-image">
+                    <i class="fas fa-building"></i>
+                </div>
+                <div class="about-story-text">
+                    <h2 data-i18n="about.story_title">مسارات الديرة: قصة نجاح سعودية</h2>
+                    <p data-i18n="about.story_p1">انطلقت مسارات الديرة في عام 2015 برؤية طموحة لإحداث نقلة نوعية في مجال خدمات التوصيل واللوجستيات
+                        في المملكة العربية السعودية. بدأنا بفريق صغير وحلم كبير، واليوم نفخر بكوننا واحدة من أكبر
+                        الشركات في هذا المجال.</p>
+                    <p data-i18n="about.story_p2">على مدى 9 سنوات من العمل المتواصل، نجحنا في بناء شبكة واسعة تضم أكثر من 27,000 كابتن ومندوب
+                        محترف، وأكثر من 180 شركة شريكة تثق بخدماتنا. نغطي أكثر من 50 مدينة في المملكة، ونوصل أكثر من 5
+                        ملايين طلب سنوياً.</p>
+                    <p data-i18n="about.story_p3">نؤمن بأن النجاح الحقيقي يكمن في رضا عملائنا وشركائنا، لذا نعمل باستمرار على تطوير خدماتنا وتحسين
+                        جودتها لنكون دائماً عند حسن ظن الجميع.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== قسم الإحصائيات ===== -->
+    <section class="section stats-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>إنجازاتنا بالأرقام</h2>
+                <p>أرقام تعكس تميزنا وريادتنا في السوق السعودي</p>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                    <div class="stat-number" data-target="9">0</div>
+                    <div class="stat-label">سنوات الخبرة</div>
+                    <p>منذ 2020 ونحن نقدم أفضل الخدمات</p>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="stat-number" data-target="99">0</div>
+                    <div class="stat-label">موظف محترف</div>
+                    <p>فريق إداري وتقني متميز</p>
+                </div>
+
+                <div class="stat-card highlight">
+                    <div class="stat-icon">
+                        <i class="fas fa-motorcycle"></i>
+                    </div>
+                    <div class="stat-number" data-target="27000">0</div>
+                    <div class="stat-plus">+</div>
+                    <div class="stat-label">كابتن ومندوب</div>
+                    <p>أكبر شبكة توصيل في المملكة</p>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <div class="stat-number" data-target="180">0</div>
+                    <div class="stat-label">شركة شريكة</div>
+                    <p>علاقات استراتيجية قوية</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== قسم الرؤية والرسالة ===== -->
+    <section class="section vision-mission">
+        <div class="container">
+            <div class="vision-mission-grid">
+                <div class="vm-card">
+                    <div class="vm-icon">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3>رؤيتنا</h3>
+                    <p>أن نكون الخيار الأول والأكثر موثوقية في مجال خدمات التوصيل واللوجستيات في المملكة العربية
+                        السعودية ودول الخليج، من خلال تقديم حلول مبتكرة تلبي احتياجات عملائنا وتتجاوز توقعاتهم.</p>
+                </div>
+
+                <div class="vm-card">
+                    <div class="vm-icon">
+                        <i class="fas fa-bullseye"></i>
+                    </div>
+                    <h3>رسالتنا</h3>
+                    <p>نسعى لتقديم خدمات توصيل ولوجستيات عالية الجودة، سريعة وآمنة، مع الالتزام بأعلى معايير الاحترافية
+                        والشفافية، وبناء شراكات طويلة الأمد مع عملائنا ومندوبينا.</p>
+                </div>
+
+                <div class="vm-card">
+                    <div class="vm-icon">
+                        <i class="fas fa-gem"></i>
+                    </div>
+                    <h3>قيمنا</h3>
+                    <ul>
+                        <li><i class="fas fa-check"></i> الموثوقية والأمانة</li>
+                        <li><i class="fas fa-check"></i> الجودة والتميز</li>
+                        <li><i class="fas fa-check"></i> الابتكار والتطوير</li>
+                        <li><i class="fas fa-check"></i> الشفافية والوضوح</li>
+                        <li><i class="fas fa-check"></i> الالتزام برضا العملاء</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== قسم لماذا مسارات الديرة ===== -->
+    <section class="section why-us">
+        <div class="container">
+            <div class="section-title">
+                <h2>لماذا نحن الخيار الأفضل؟</h2>
+                <p>مزايا تجعلنا متفردين في السوق</p>
+            </div>
+
+            <div class="why-us-grid">
+                <div class="why-card">
+                    <i class="fas fa-shield-alt"></i>
+                    <h4>الموثوقية</h4>
+                    <p>نضمن وصول طلباتك بأمان تام مع تأمين شامل على جميع الشحنات</p>
+                </div>
+
+                <div class="why-card">
+                    <i class="fas fa-clock"></i>
+                    <h4>السرعة</h4>
+                    <p>متوسط وقت التوصيل 30 دقيقة داخل المدن الرئيسية</p>
+                </div>
+
+                <div class="why-card">
+                    <i class="fas fa-map-marked-alt"></i>
+                    <h4>التغطية الشاملة</h4>
+                    <p>نغطي أكثر من 50 مدينة ومنطقة في المملكة</p>
+                </div>
+
+                <div class="why-card">
+                    <i class="fas fa-headset"></i>
+                    <h4>الدعم المستمر</h4>
+                    <p>فريق دعم متاح 24/7 للإجابة على استفساراتك</p>
+                </div>
+
+                <div class="why-card">
+                    <i class="fas fa-mobile-alt"></i>
+                    <h4>تتبع مباشر</h4>
+                    <p>تتبع طلباتك لحظة بلحظة عبر تطبيقنا</p>
+                </div>
+
+                <div class="why-card">
+                    <i class="fas fa-chart-line"></i>
+                    <h4>تقارير مفصلة</h4>
+                    <p>تقارير وإحصائيات دقيقة لجميع عملياتك</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ===== قسم الفريق ===== -->
+    <section class="section team-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>فريقنا القيادي</h2>
+                <p>قادة ذوو خبرة ورؤية استراتيجية</p>
+            </div>
+
+            <div class="team-grid">
+                <div class="team-card">
+                    <div class="team-image">
+                        <i class="fas fa-user"></i>
+                    </div>
+
+                    <h4>عبدالله سويفي </h4>
+                    <p class="team-role">المدير التنفيذي</p>
+                    <p class="team-bio">قيادة الرؤية الاستراتيجية للشركة</p>
+                </div>
+
+                <div class="team-card">
+                    <div class="team-image">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <h4>حسام نشأت</h4>
+                    <p class="team-role">مديرة العمليات</p>
+                    <p class="team-bio">إدارة وتطوير العمليات اللوجستية</p>
+                </div>
+
+                <div class="team-card">
+                    <div class="team-image">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <h4>يوسف محمد</h4>
+                    <p class="team-role">مدير التقنية</p>
+                    <p class="team-bio">تطوير الحلول التقنية والابتكار</p>
+                </div>
+
+                <div class="team-card">
+                    <div class="team-image">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <h4>عبدالرحمن  الغامدي</h4>
+                    <p class="team-role">مديرة العلاقات</p>
+                    <p class="team-bio">بناء الشراكات الاستراتيجية</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== قسم الانضمام ===== -->
+    <section class="section cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>هل أنت مستعد للانضمام إلينا؟</h2>
+                <p>كن جزءاً من قصة النجاح وابدأ رحلتك مع مسارات الديرة اليوم</p>
+                <button class="btn btn-accent" id="ctaRegisterBtn">سجل الآن</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== التذييل ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 data-i18n="footer.about_title">عن مسارات الديرة</h3>
+                    <p data-i18n="footer.about_desc">شركة رائدة في مجال خدمات التوصيل واللوجستيات في المملكة العربية السعودية منذ عام 2015. نقدم
+                        حلولاً متكاملة للشركات والأفراد بأعلى معايير الجودة.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h3 data-i18n="footer.quick_links">روابط سريعة</h3>
+                    <ul>
+                        <li><a href="index.html"><i class="fas fa-chevron-left"></i> <span data-i18n="nav.home">الرئيسية</span></a></li>
+                        <li><a href="gallery.html"><i class="fas fa-chevron-left"></i> <span data-i18n="nav.gallery">معرض الصور</span></a></li>
+                        <li><a href="about.html"><i class="fas fa-chevron-left"></i> <span data-i18n="nav.about">من نحن</span></a></li>
+                        <li><a href="contact.html"><i class="fas fa-chevron-left"></i> <span data-i18n="nav.contact">تواصل معنا</span></a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3 data-i18n="footer.services">خدماتنا</h3>
+                    <ul>
+                        <li><a href="#"><i class="fas fa-chevron-left"></i> <span data-i18n="footer.service1">التوصيل السريع</span></a></li>
+                        <li><a href="#"><i class="fas fa-chevron-left"></i> <span data-i18n="footer.service2">الشحن الداخلي</span></a></li>
+                        <li><a href="#"><i class="fas fa-chevron-left"></i> <span data-i18n="footer.service3">الحلول اللوجستية</span></a></li>
+                        <li><a href="#"><i class="fas fa-chevron-left"></i> <span data-i18n="footer.service4">التخزين والتوزيع</span></a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3 data-i18n="footer.contact">تواصل معنا</h3>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> 920000000</li>
+                        <li><i class="fas fa-envelope"></i> info@masarat.sa</li>
+                        <li><i class="fas fa-location-dot"></i> الرياض، المملكة العربية السعودية</li>
+                        <li><i class="fas fa-clock"></i> الأحد - الخميس: 8 صباحاً - 10 مساءً</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 مسارات الديرة. <span data-i18n="footer.copyright">جميع الحقوق محفوظة.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/translations-enhanced.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/about.js"></script>
+</body>
+
+</html>

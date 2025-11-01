@@ -1,0 +1,370 @@
+/* ===== معرض الصور - الأنماط (من الملف الأصلي) ===== */
+
+.gallery-hero {
+    background: linear-gradient(135deg, var(--primary-color) 0%, #2563eb 100%);
+    color: var(--white-color);
+    padding: 80px 0 60px;
+    position: relative; /* تمت إضافته لدعم الرسوم المتحركة الجديدة */
+    overflow: hidden; /* تمت إضافته لدعم الرسوم المتحركة الجديدة */
+}
+
+.gallery-hero .section-title h1 {
+    font-size: 3rem;
+    font-weight: 900;
+    color: var(--white-color);
+    margin-bottom: 15px;
+}
+
+.gallery-hero .section-title h1::after {
+    background: var(--accent-color);
+}
+
+.gallery-hero .section-title p {
+    color: var(--white-color);
+    opacity: 0.95;
+    font-size: 1.2rem;
+}
+
+/* ===== DARK THEME FIX - Force white text in gallery hero (من الملف الأصلي) ===== */
+[data-theme="dark"] .gallery-hero .section-title h1,
+[data-theme="dark"] .gallery-hero .section-title p {
+    color: #ffffff !important;
+}
+
+/* ==================================================================
+== تم استبدال الأقسام التالية بالكامل من gallery_updated.css ==
+==================================================================
+*/
+
+/* ===== Gallery Section (من الملف الجديد) ===== */
+.gallery-section {
+    padding: 80px 0;
+    background: var(--light-color);
+}
+
+/* ===== Filter Buttons (من الملف الجديد) ===== */
+.gallery-filters {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 50px;
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+    padding: 12px 30px;
+    background: var(--white-color);
+    border: 2px solid var(--border-color);
+    border-radius: 50px;
+    color: var(--text-color);
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.filter-btn:hover {
+    background: var(--primary-color);
+    color: var(--white-color);
+    border-color: var(--primary-color);
+    transform: translateY(-2px);
+}
+
+.filter-btn.active {
+    background: var(--primary-color);
+    color: var(--white-color);
+    border-color: var(--primary-color);
+}
+
+/* ===== Gallery Grid (من الملف الجديد) ===== */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.gallery-item {
+    position: relative;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+    cursor: pointer;
+    opacity: 1;
+    transform: scale(1);
+}
+
+.gallery-item:hover {
+    transform: scale(1.05);
+    box-shadow: var(--shadow-lg);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+    transition: var(--transition);
+}
+
+.gallery-item:hover img {
+    transform: scale(1.1);
+}
+
+/* ===== Gallery Overlay (من الملف الجديد) ===== */
+.gallery-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(180deg, transparent 0%, rgba(0, 0, 0, 0.8) 100%);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 25px;
+    opacity: 0;
+    transition: var(--transition);
+}
+
+.gallery-item:hover .gallery-overlay {
+    opacity: 1;
+}
+
+.gallery-overlay h3 {
+    color: #ffffff;
+    font-size: 1.3rem;
+    margin-bottom: 5px;
+    font-weight: 700;
+}
+
+.gallery-overlay p {
+    color: #ffffff;
+
+    font-size: 0.95rem;
+    opacity: 0.9;
+    margin-bottom: 15px;
+}
+
+/* ===== View Button (من الملف الجديد) ===== */
+.view-btn {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0);
+    background: var(--white-color);
+    color: var(--primary-color);
+    border: none;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    font-size: 1.5rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    z-index: 10;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+.gallery-item:hover .view-btn {
+    transform: translate(-50%, -50%) scale(1);
+}
+
+.view-btn:hover {
+    background: var(--primary-color);
+    color: var(--white-color);
+    transform: translate(-50%, -50%) scale(1.1) !important;
+}
+
+/* ===== Lightbox Styles - FIXED (من الملف الجديد) ===== */
+.lightbox {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.95);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+    padding: 20px;
+}
+
+.lightbox.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.lightbox-content {
+    position: relative;
+    max-width: 90%;
+    max-height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.lightbox-content img {
+    max-width: 100%;
+    max-height: 90vh;
+    object-fit: contain;
+    border-radius: 10px;
+    box-shadow: 0 10px 50px rgba(0, 0, 0, 0.5);
+    animation: lightboxZoomIn 0.3s ease;
+}
+
+@keyframes lightboxZoomIn {
+    from {
+        transform: scale(0.8);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+/* ===== Lightbox Close Button (من الملف الجديد) ===== */
+.lightbox-close {
+    position: fixed;
+    top: 30px;
+    right: 30px;
+    background: var(--white-color);
+    color: var(--dark-color);
+    border: none;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    font-size: 1.5rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    z-index: 10000;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+.lightbox-close:hover {
+    background: var(--primary-color);
+    color: var(--white-color);
+    transform: rotate(90deg) scale(1.1);
+}
+
+/* ===== Hidden Items (من الملف الجديد) ===== */
+.gallery-item.hidden {
+    display: none;
+}
+
+/* ===== Responsive Design (من الملف الجديد) ===== */
+@media (max-width: 768px) {
+    .gallery-hero .section-title h1 {
+        font-size: 2rem;
+    }
+    
+    .gallery-grid {
+        grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+        gap: 20px;
+    }
+    
+    .gallery-item img {
+        height: 250px;
+    }
+    
+    .filter-btn {
+        padding: 10px 20px;
+        font-size: 0.9rem;
+    }
+    
+    .lightbox-close {
+        top: 15px;
+        right: 15px;
+        width: 40px;
+        height: 40px;
+    }
+    
+    .lightbox-content {
+        max-width: 95%;
+    }
+}
+
+@media (max-width: 480px) {
+    .gallery-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+    
+    .gallery-filters {
+        gap: 10px;
+    }
+    
+    .filter-btn {
+        padding: 8px 16px;
+        font-size: 0.85rem;
+    }
+}
+
+/* ===== Loading Animation (من الملف الجديد) ===== */
+.gallery-item.loaded {
+    animation: fadeInUp 0.6s ease;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ===== Dark Theme Adjustments (من الملف الجديد) ===== */
+[data-theme="dark"] .gallery-section {
+    background: var(--light-color);
+}
+
+[data-theme="dark"] .filter-btn {
+    background: var(--card-bg);
+    border-color: var(--border-color);
+    color: var(--text-color);
+}
+
+[data-theme="dark"] .filter-btn:hover,
+[data-theme="dark"] .filter-btn.active {
+    background: var(--primary-color);
+    color: var(--white-color);
+    border-color: var(--primary-color);
+}
+
+[data-theme="dark"] .gallery-item {
+    background: var(--card-bg);
+}
+
+[data-theme="dark"] .view-btn {
+    background: var(--card-bg);
+    color: var(--primary-color);
+}
+
+[data-theme="dark"] .view-btn:hover {
+    background: var(--primary-color);
+    color: var(--white-color);
+}
+
+[data-theme="dark"] .lightbox-close {
+    background: var(--card-bg);
+    color: var(--text-color);
+}
+
+[data-theme="dark"] .lightbox-close:hover {
+    background: var(--primary-color);
+    color: var(--white-color);
+}
